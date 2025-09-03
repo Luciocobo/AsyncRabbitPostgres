@@ -1,0 +1,6 @@
+@AsyncRabbitPostgres_HostAddress = http://localhost:5019
+
+GET {{AsyncRabbitPostgres_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

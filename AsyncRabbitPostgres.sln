@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AsyncRabbitPostgres", "AsyncRabbitPostgres.csproj", "{1A903A30-5998-4C3C-9DC6-1CF54810E8DA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1A903A30-5998-4C3C-9DC6-1CF54810E8DA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1A903A30-5998-4C3C-9DC6-1CF54810E8DA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1A903A30-5998-4C3C-9DC6-1CF54810E8DA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1A903A30-5998-4C3C-9DC6-1CF54810E8DA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4265E369-3735-457E-999D-51943D3DDF97}
+	EndGlobalSection
+EndGlobal
